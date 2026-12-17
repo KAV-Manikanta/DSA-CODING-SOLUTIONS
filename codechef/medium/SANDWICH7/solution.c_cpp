@@ -1,0 +1,15 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+    int B,H,C;
+    cin >> B >> H >> C;
+    if(B / 2 <= (H + C)){
+        cout << B/2 ;
+    }
+    else{
+        cout << (H+C) << endl;
+    }
+    return 0;
+}
