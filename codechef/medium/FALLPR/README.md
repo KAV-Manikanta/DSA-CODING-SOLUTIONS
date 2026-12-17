@@ -77,7 +77,7 @@ Thus, it's impossible to make the array  *good*  after a single deletion.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-09-23T15:57:11.957Z  
+**Submitted:** 2026-09-23T15:57:57.944Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
