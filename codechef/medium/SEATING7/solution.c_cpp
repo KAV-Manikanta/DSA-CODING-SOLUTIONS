@@ -8,10 +8,23 @@ int main() {
     while(T--){
         int N,M,K;
         cin >> N >> M >> K;
-        int Arr[N+1] ;
-        for(int i = 1 ; i < N+1 ; i++){
-            cin >> Arr[i] ;
+        vector<bool>Seats(N+1,true);
+        Seats[0] = false;
+        for(int i = 1 ; i <= M ; i++){
+            int Temp;
+            cin >> Temp;
+            Seats[Temp] = false;
         }
-        
+        for(int i = 1 ; i < N+1 ; i++){
+            if(Seats[i]){
+                cout << i << " ";
+                K--;
+            }
+            if(K == 0){
+                break;
+            }
+        }
+        cout << endl;
     }
+    return 0;
 }
